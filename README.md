@@ -11,7 +11,7 @@ Projek sistem absensi sederhana berbasis pengenalan wajah (Face Recognition) men
 
 1. **Clone repository ini**:
    ```bash
-   git clone <link-repo-anda>
+   git clone https://github.com/NorpajSucces/Face-Recognition-Absensece
    cd Face-Recognition-Absensece
    ```
 
